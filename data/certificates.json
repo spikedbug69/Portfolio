@@ -1,0 +1,79 @@
+[
+  {
+    "title": "UI/UX Fundamentals",
+    "issuer": "IMIOT",
+    "category": "Workshop",
+    "year": "2023",
+    "file": "UIUX.pdf"
+  },
+  {
+    "title": "CS50: Introduction to Cybersecurity",
+    "issuer": "Harvard (CS50)",
+    "category": "Course",
+    "year": "2025",
+    "file": "CS50_Cybersecurity.pdf"
+  },
+  {
+    "title": "Bug Bounty Researcher Program",
+    "issuer": "ISAC (NCBBR)",
+    "category": "Program",
+    "year": "2025",
+    "file": "NCBBR.pdf"
+  },
+  {
+    "title": "Google Cybersecurity",
+    "issuer": "Google",
+    "category": "Course",
+    "year": "",
+    "file": "google-cybersecurity.pdf"
+  },
+  {
+    "title": "IBM Pentester",
+    "issuer": "IBM",
+    "category": "Course",
+    "year": "",
+    "file": "ibm-pentester.pdf"
+  },
+  {
+    "title": "Cybersecurity and Privacy",
+    "issuer": "NPTEL",
+    "category": "Course",
+    "year": "",
+    "file": "NPTL.pdf"
+  },
+  {
+    "title": "PostgreSQL",
+    "issuer": "University of Michigan",
+    "category": "Course",
+    "year": "2026",
+    "file": "postgresql-michigan.pdf"
+  },
+  {
+    "title": "Python Basics",
+    "issuer": "Hacker Rank",
+    "category": "Course",
+    "year": "2026",
+    "file": "HackerRank.pdf"
+  },
+  {
+    "title": "Advent of Cyber",
+    "issuer": "TryHackMe",
+    "category": "Course",
+    "year": "2025",
+    "file": "Advent_of_Cyber.pdf"
+  },
+  {
+    "title": "National Cybersecurity Hackathon, Finalist",
+    "issuer": "NIT Calicut",
+    "category": "Competition",
+    "year": "",
+    "file": "Finalist_NCSC.pdf"
+  },
+  {
+    "title": "HackZero '26 CTF, Certificate of Excellence",
+    "issuer": "HackZero",
+    "category": "Competition",
+    "year": "2026",
+    "file": "idk.pdf"
+  }
+]
