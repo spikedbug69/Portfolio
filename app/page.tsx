@@ -1,7 +1,6 @@
 import Link from "next/link";
 import Nav from "@/components/Nav";
 import Terminal from "@/components/Terminal";
-import Photo from "@/components/Photo";
 import { EMAIL, LINKS, PROJECTS, EXPERIENCE, TRAINING, KIT, RECOGNITION, LEARNING } from "@/lib/data";
 
 const MQ = ["Web pentesting", "Bug bounty", "OWASP Top 10", "Burp Suite", "Rust and eBPF", "CTF forensics", "Docker", "DevSecOps", "Python", "Linux"];
@@ -17,7 +16,7 @@ export default function Home() {
           <Nav />
           <header className="hero">
             <div>
-              <h1>Ajay M<br />Nambiar<span className="stk">a.k.a. Spike</span></h1>
+              <h1>Ajay M<br />Nambiar<span className="stk">a.k.a. spike</span></h1>
               <p className="lede"><strong>I break web apps, then I help fix them.</strong> Cybersecurity undergrad from Kannur, running CTFs, building security tools, and looking for my first security or DevSecOps role.</p>
               <div className="btns"><Link className="btn p" href="/#contact">Hire me</Link><Link className="btn" href="/#work">See my work</Link></div>
             </div>
@@ -51,7 +50,22 @@ export default function Home() {
           <div className="board">
             {PROJECTS.map((p, i) => (
               <details key={p.title} className={"ch k" + (i % 4)}>
-                <summary><div className="top"><span>{p.status === "Built" ? "Solved" : p.status === "Ongoing" ? "In progress" : "Final push"}</span><b /></div><h3>{p.title}</h3><small>{p.role}</small></summary>
+                <summary>
+  <div className="top">
+    <span>
+      {p.status === "Built"
+        ? "Completed"
+        : p.status === "Ongoing"
+          ? "In progress"
+          : p.status === "Final stage"
+            ? "Final push"
+            : "On-Hold"}
+    </span>
+    <b />
+  </div>
+  <h3>{p.title}</h3>
+  <small>{p.role}</small>
+</summary>
                 <div className="body">
                   <ul>{p.points.map((t) => <li key={t}>{t}</li>)}</ul>
                   {(p.link || p.links) && <p>{(p.links ?? [["View on GitHub", p.link!]]).map(([l, h]) => <a key={h} href={h} style={{ marginRight: 16 }}>{l}</a>)}</p>}
