@@ -39,12 +39,12 @@ h1{font-weight:800;font-size:clamp(46px,9vw,112px);line-height:.84;letter-spacin
 .tbox{height:300px;overflow:auto;padding:14px 16px}
 .tbox p{margin:0 0 8px;white-space:pre-wrap;word-break:break-word}
 .tbox .c{color:var(--mint)}
-.tin{display:flex;gap:8px;border-top:2px solid #14123a;padding:10px 16px;background:#13113a}
+.tin{display:flex;gap:8px;border-top:2px solid #05041c;padding:10px 16px;background:#13113a}
 .tin input{flex:1;min-width:0;background:none;border:0;color:#fff;font:inherit;font-size:16px}
 .tin input:focus-visible{outline:none}
 .tip{display:flex;gap:8px;flex-wrap:wrap;padding:0 16px 14px;background:#13113a}
 .tip button{background:none;border:1.5px solid #5b57b8;color:#cfcbff;border-radius:16px;padding:2px 11px;font:inherit;font-size:13px;cursor:pointer}
-.tip button:hover{background:var(--sun);color:#14123a;border-color:var(--sun)}
+.tip button:hover{background:var(--sun);color:#07061e;border-color:var(--sun)}
 .mq{background:var(--sun);color:#14123a;border-bottom:3px solid var(--ink);overflow:hidden;white-space:nowrap;font-weight:800;font-size:22px;letter-spacing:-.02em}
 .mq div{display:inline-block;padding:12px 0;animation:mq 38s linear infinite}
 .mq span{margin:0 22px}.mq span::after{content:"✦";margin-left:44px;color:var(--pink)}
