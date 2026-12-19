@@ -33,7 +33,7 @@ h1{font-weight:800;font-size:clamp(46px,9vw,112px);line-height:.84;letter-spacin
 .btn{display:inline-block;padding:12px 22px;border-radius:12px;font-weight:800;text-decoration:none;border:3px solid #14123a;background:#fff;color:#14123a!important;box-shadow:4px 4px 0 #14123a;transition:transform .12s,box-shadow .12s}
 .btn.p{background:var(--pink)}
 .btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 #14123a}
-.term{background:#0d0b2b;color:#e8e6ff;border:3px solid #14123a;border-radius:14px;box-shadow:8px 8px 0 #14123a;font:400 14px/1.65 var(--font-mono),monospace;overflow:hidden}
+.term{background:#030125;color:#e8e6ff;border:3px solid #14123a;border-radius:14px;box-shadow:8px 8px 0 #14123a;font:400 14px/1.65 var(--font-mono),monospace;overflow:hidden}
 .term header{display:flex;gap:7px;align-items:center;padding:10px 14px;background:#1d1a52;border-bottom:2px solid #14123a;color:#a9a5e8;font-size:13px}
 .term header i{width:11px;height:11px;border-radius:50%;background:var(--pink)}.term header i+i{background:var(--sun)}.term header i+i+i{background:var(--mint)}
 .tbox{height:300px;overflow:auto;padding:14px 16px}
